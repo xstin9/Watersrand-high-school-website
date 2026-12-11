@@ -9,6 +9,7 @@
   Optional: pos:'center 30%' moves the photo's focus point (left/center/right  top/center/bottom).
 */
 window.POSTS=[
+{d:'11 Dec 2026',t:'Online lessons: join the waiting list',x:'We are planning recorded online lessons for Grades 5 to 12, so learners can catch up, revise or study from home. Joining the waiting list is free. Tell us your subjects and where you live.',img:'images/gallery-2.jpg'},
 {d:'6 Dec 2026',t:'2027 admissions are open',x:'Applications are open for Grade R to Grade 12 at our Johannesburg, Pretoria and Newcastle campuses. Fill in the enrolment form on this page or call your nearest campus.',img:'images/gallery-1.jpg'},
 {d:'6 Dec 2026',t:'A splash at our swimming pool function',x:'Learners and staff enjoyed a fun, sunny day at the swimming pool. Moments like these build friendships and school spirit beyond the classroom.',img:'images/news/swimming-pool.jpg',pos:'center 70%',alt:'Learners at the swimming pool'},
 {d:'6 Dec 2026',t:'Award ceremony: our top achievers',x:'Learners proudly received their certificates and trophies at the award ceremony. Well done to all our top achievers!',img:'images/news/award-top-achievers.jpg',pos:'center 30%',alt:'Top achievers holding trophies and certificates'},

@@ -72,12 +72,23 @@ details{border:1px solid var(--line);border-radius:18px;padding:6px 20px;margin-
 .pay{margin-top:28px;background:linear-gradient(160deg,#101d44,#0b1635);border:1px solid var(--gold);border-radius:24px;padding:26px;max-width:640px}.pay h3{margin:0 0 8px;font-size:24px;color:var(--gold)}.pay dl{margin:0}.pay dl div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.pay dt{color:var(--mut)}.pay dd{margin:0;font-weight:600;text-align:right}
 .tabs{display:inline-flex;gap:4px;background:#0b1635;border:1px solid var(--line);border-radius:99px;padding:4px;margin-bottom:24px}.tabs button{border:0;background:transparent;color:var(--mut);font:inherit;font-weight:600;padding:9px 20px;border-radius:99px;cursor:pointer}.tabs button.on{background:var(--gold);color:#101a38}.pane[hidden]{display:none}
 .posts{align-items:start;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.post{background:linear-gradient(160deg,#101d44,#0b1635);border:1px solid var(--line);border-radius:24px;overflow:hidden}.post img{width:100%;height:auto;max-height:460px;object-fit:cover;display:block}.post div{padding:20px 22px 24px}.post small{color:var(--gold);font-weight:600}.post h3{margin:6px 0;font-size:21px}.post p{margin:0;color:var(--mut)}
+.railw{position:relative}.arr{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(7,18,46,.78);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;font-size:28px;line-height:1;cursor:pointer}.arr:hover{background:var(--gold);color:#101a38}.arr.l{left:14px}.arr.r{right:14px}@media(hover:none){.arr{display:none}}.rail{cursor:grab}.rail img{-webkit-user-drag:none;user-select:none}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.step{background:linear-gradient(160deg,#101d44,#0b1635);border:1px solid #26335a;border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:14px}
+.step .n{color:#e5b53a;font-weight:700;font-size:14px;letter-spacing:.08em}
+.step h3{margin:0;font-size:22px}.step p{margin:0;color:#a1a9be}
+.vis{height:190px;border-radius:18px;background:#0c1938;border:1px solid #26335a;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center}
+.vis img{width:100%;height:100%;object-fit:cover;display:block}
+.mf{width:78%;display:grid;gap:8px}.mf i{display:block;height:22px;border-radius:7px;background:#16254f;border:1px solid #26335a}.mf i:nth-child(2){width:70%}.mf b{display:block;height:26px;border-radius:99px;background:#e5b53a;text-align:center;font:700 11px/26px system-ui;color:#101a38}
+.wa{width:86%;display:grid;gap:8px;font-size:12px}.wa span{padding:8px 11px;border-radius:12px;max-width:85%}.wa .a{background:#16254f;color:#d4daea;border-top-left-radius:3px}.wa .b{background:#0c5a3a;color:#d7ffe9;margin-left:auto;border-top-right-radius:3px}
+.soc{display:flex;flex-wrap:wrap}.soc a{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border:1.5px solid var(--gold);border-radius:99px;color:var(--gold);text-decoration:none;font-weight:600;margin:0 10px 10px 0}.soc a:hover{background:var(--gold);color:#101a38}.soc svg{width:18px;height:18px;fill:currentColor}.soc.small{justify-content:center;margin-bottom:6px}.soc.small a{padding:6px 14px;font-size:13px;margin:0 5px 8px}
 footer{padding:40px 6vw 90px;color:var(--mut);font-size:14px;text-align:center;border-top:1px solid var(--line)}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.words span{opacity:1}}
 </style></head>
 <body>
 <nav><a class="b" href="#top"><img src="images/logo.png" alt="Watersrand High School logo">Watersrand</a>
-<div class="l"><a href="#why">Why us</a><a href="#gallery">Gallery</a><a href="#fees">Fees</a><a href="#news">News</a><a href="#stationery">Stationery</a><a href="#contact">Contact</a><a class="cta" href="#register">Enrol now</a></div></nav>
+<div class="l"><a href="#why">Why us</a><a href="#gallery">Gallery</a><a href="#fees">Fees</a><a href="#online">Online lessons</a><a href="#news">News</a><a href="#stationery">Stationery</a><a href="#contact">Contact</a><a class="cta" href="#register">Enrol now</a></div></nav>
 
 <header class="pin hero" id="top"><div class="stage">
 <div class="bg" id="hbg" style="background-image:url(images/hero.jpg)"></div><div class="shade"></div>
@@ -97,13 +108,23 @@ footer{padding:40px 6vw 90px;color:var(--mut);font-size:14px;text-align:center;b
 <div class="card rv"><div class="n">05</div><h3>A brighter future</h3><p>Building it together with parents.</p></div>
 </div></section>
 
+<section class="sec" id="online"><h2 class="rv">Online lessons. Coming soon.</h2><p class="lead rv">Catch up, revise or study from home. Two ways to learn, from Grade 5 to Grade 12.</p>
+<div class="cards rv" style="margin-bottom:22px"><div class="card"><div class="n">OPTION 1</div><h3>Current learners</h3><p>Extra lessons to catch up and revise while you attend Watersrand.</p></div>
+<div class="card"><div class="n">OPTION 2</div><h3>Distance learners</h3><p>Live far away? Study from home and write your tests and exams at a campus.</p></div></div>
+<div class="rv"><div class="steps">
+<div class="step"><div class="n">STEP 1</div><div class="vis"><div class="mf"><i></i><i></i><i></i><b>Reserve my place</b></div></div><h3>Join the waiting list</h3><p>Choose your path and fill in the short form. It’s free.</p></div>
+<div class="step"><div class="n">STEP 2</div><div class="vis"><div class="wa"><span class="a">Hi! Your place is reserved. Here is how it works…</span><span class="b">Thank you, I’m ready to start</span><span class="a">Chat to us on WhatsApp: 082 622 0202</span></div></div><h3>We message you on WhatsApp</h3><p>We confirm your subjects and tell you when places open.</p></div>
+<div class="step"><div class="n">STEP 3</div><div class="vis"><img src="images/classroom.jpg" alt="Learners studying" loading="lazy"></div><h3>Learn day by day</h3><p>Lessons open one by one, so learners always know what to do next.</p></div>
+</div></div>
+<div class="rv" style="margin-top:26px"><a class="btn" href="courses/#join">Reserve my child’s place</a><a class="btn o" target="_blank" rel="noopener" href="https://wa.me/27826220202?text=Hi%20Watersrand%2C%20I%27d%20like%20to%20know%20more%20about%20the%20online%20lessons">Chat on WhatsApp</a></div>
+<p class="note rv" style="margin-top:12px">Free to join. No payment now. <a href="courses/" style="color:var(--gold)">See how it works</a></p></section>
 <section class="pin class"><div class="stage"><div class="ph" id="cph" style="background-image:url(images/classroom.jpg)"></div><div class="shade"></div>
 <div class="fx" data-r="0 .15 .4 .55"><h2 class="big">Focused<br><em>classrooms.</em></h2></div>
 <div class="fx" data-r=".5 .65 .95 1.1"><h2 class="big">Learners who<br><em>shine.</em></h2></div>
 </div></section>
 
 <section class="sec" id="gallery" style="padding-bottom:6vh"><h2 class="rv">Life at Watersrand.</h2><p class="lead rv">Learning, celebrating and having fun together.</p></section>
-<div class="rail rv">
+<div class="railw rv"><button class="arr l" aria-label="Previous photos">&#8249;</button><div class="rail" id="rail">
 <figure><img src="images/gallery-1.jpg" alt="Watersrand learners outdoors" loading="lazy"></figure>
 <figure class="tall"><img src="images/news/swimming-pool.jpg" alt="Learners at the swimming pool" loading="lazy" style="object-position:center 60%"></figure>
 <figure class="tall"><img src="images/news/award-top-achievers.jpg" alt="Top achievers with trophies and certificates" loading="lazy" style="object-position:center 20%"></figure>
@@ -115,7 +136,7 @@ footer{padding:40px 6vw 90px;color:var(--mut);font-size:14px;text-align:center;b
 <figure><img src="images/gallery-5.jpg" alt="Watersrand learners in uniform" loading="lazy"></figure>
 <figure><img src="images/gallery-6.jpg" alt="Learners smiling together" loading="lazy"></figure>
 <figure><img src="images/gallery-7.jpg" alt="Learners in the classroom area" loading="lazy"></figure>
-</div>
+</div><button class="arr r" aria-label="Next photos">&#8250;</button></div>
 
 <section class="sec" id="fees"><h2 class="rv">School fees.</h2><p class="lead rv">Education is the foundation of success. Choose to pay monthly, termly or once a year.</p>
 <div class="tabs rv" role="tablist"><button class="on" data-c="jhb">Johannesburg</button><button data-c="pta">Pretoria</button><button data-c="kzn">Newcastle</button></div>
@@ -161,11 +182,12 @@ footer{padding:40px 6vw 90px;color:var(--mut);font-size:14px;text-align:center;b
 <img class="pic" src="images/newcastle.jpg" alt="Learners at the Newcastle campus" style="max-height:260px"></div>
 <p class="note" style="margin:14px 0 12px">Tel: <a href="tel:0730120111">073 012 0111</a></p>
 <div class="acts"><a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/9qmSGbjszWZfzHay7">Open in Google Maps</a><a class="btn o" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=27+Voortrekker+Street,+Newcastle,+KwaZulu-Natal">Get directions</a></div></div>
+<h3 class="rv" style="margin:56px 0 12px;color:var(--gold)">Follow us</h3><div class="rv"><div class="soc "><a href="https://www.facebook.com/profile.php?id=100076378900155" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.7V21h2.8z"/></svg>Facebook</a><a href="https://www.tiktok.com/@watersrandcombine" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.3 2.2 1.6 3.6 3.9 3.8v3c-1.4.1-2.6-.3-3.9-1.1v5.9c0 3.7-3 5.9-6 5.3-2.7-.5-4.6-3-4.1-5.8.5-2.8 3.1-4.6 5.8-4.2v3.1c-1.5-.4-3 .6-3 2.1 0 1.3 1.1 2.3 2.4 2.1 1.1-.2 1.9-1.1 1.9-2.3V3h3z"/></svg>TikTok</a></div></div>
 <h3 class="rv" style="margin:56px 0 12px;color:var(--gold)">Contact</h3><div class="cards">
 <div class="card rv"><h3>Call</h3><p>011 333 7140<br>082 622 0202<br>072 600 8797</p></div>
 <div class="card rv"><h3>Email</h3><p><a href="mailto:watersrandcombinedschool@gmail.com">watersrandcombinedschool@gmail.com</a></p></div>
 </div></section>
-<footer><img src="images/logo.png" alt="Watersrand logo" style="height:56px;display:block;margin:0 auto 12px">Watersrand High School · Educate • Empower • Excel · #WatersrandHighSchool<br><a href="admin/" style="color:var(--mut);font-size:12px">Staff login</a></footer>
+<footer><div class="soc small"><a href="https://www.facebook.com/profile.php?id=100076378900155" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.7V21h2.8z"/></svg>Facebook</a><a href="https://www.tiktok.com/@watersrandcombine" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.3 2.2 1.6 3.6 3.9 3.8v3c-1.4.1-2.6-.3-3.9-1.1v5.9c0 3.7-3 5.9-6 5.3-2.7-.5-4.6-3-4.1-5.8.5-2.8 3.1-4.6 5.8-4.2v3.1c-1.5-.4-3 .6-3 2.1 0 1.3 1.1 2.3 2.4 2.1 1.1-.2 1.9-1.1 1.9-2.3V3h3z"/></svg>TikTok</a></div><img src="images/logo.png" alt="Watersrand logo" style="height:56px;display:block;margin:0 auto 12px">Watersrand High School · Educate • Empower • Excel · #WatersrandHighSchool<br><a href="courses/" style="color:var(--mut);font-size:12px">Online lessons</a> · <a href="admin/" style="color:var(--mut);font-size:12px">Staff login</a></footer>
 
 <script src="config.js"></script>
 <script src="posts.js"></script>
@@ -202,6 +224,12 @@ addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(u
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
 [].forEach.call(document.querySelectorAll('.rv'),function(e,i){e.style.transitionDelay=(i%5)*70+'ms';io.observe(e)});
 [].forEach.call(document.querySelectorAll('.tabs button'),function(b){b.addEventListener('click',function(){[].forEach.call(document.querySelectorAll('.tabs button'),function(x){x.classList.toggle('on',x===b)});['jhb','pta','kzn'].forEach(function(c){document.getElementById('p-'+c).hidden=(c!==b.dataset.c)})})});
+var rl=document.getElementById('rail');
+document.querySelector('.arr.l').onclick=function(){rl.scrollBy({left:-rl.clientWidth*.8,behavior:'smooth'})};
+document.querySelector('.arr.r').onclick=function(){rl.scrollBy({left:rl.clientWidth*.8,behavior:'smooth'})};
+var dn=false,sx=0,sl=0;rl.addEventListener('mousedown',function(e){dn=true;sx=e.pageX;sl=rl.scrollLeft;rl.style.scrollSnapType='none';rl.style.cursor='grabbing'});
+addEventListener('mouseup',function(){if(dn){dn=false;rl.style.scrollSnapType='';rl.style.cursor=''}});
+addEventListener('mousemove',function(e){if(dn){rl.scrollLeft=sl-(e.pageX-sx)}});
 var dr=document.getElementById('dir');dr.addEventListener('submit',function(e){e.preventDefault();var v=document.getElementById('from').value.trim();var a=document.createElement('a');a.href='https://www.google.com/maps/dir/?api=1&destination=111+Commissioner+Street,+Eloff+Street,+Johannesburg,+2001'+(v?'&origin='+encodeURIComponent(v):'');a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()});
 var ACCESS_KEY='c21333ca-7a11-47d4-88d6-1963058a9f1d';
 var f=document.getElementById('reg');
@@ -218,4 +246,5 @@ var d={'access_key':ACCESS_KEY,'from_name':'Watersrand High School Website','sub
 bt.disabled=true;bt.textContent='Sending...';
 fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json()}).then(function(j){if(!j.success)throw 0;ok.style.display='block';f.reset()}).catch(function(){er.textContent='Sorry, we could not send your application. Please call or email the school.';er.style.display='block'}).then(function(){bt.disabled=false;bt.textContent='Submit application'})});
 })();
-</script></body></html>
+</script><script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script>
+</body></html>

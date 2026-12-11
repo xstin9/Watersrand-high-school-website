@@ -1,0 +1,147 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" type="image/png" href="../images/favicon.png">
+<title>Watersrand Online Lessons | Grades 5–12 Waiting List</title>
+<meta name="description" content="Online lessons for Grades 5 to 12. Two options: current learners and distance learners. Reserve your place for free.">
+<style>
+:root{color-scheme:dark;--navy:#07122e;--gold:#e5b53a;--text:#f5f5f7;--mut:#a1a9be;--line:#26335a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}html{scroll-behavior:smooth}
+body{margin:0;background:var(--navy);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.demo{background:var(--gold);color:#101a38;text-align:center;font-size:13px;font-weight:700;padding:6px 10px}
+nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:12px clamp(16px,4vw,40px);background:rgba(7,18,46,.7);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(255,255,255,.08)}
+nav a{text-decoration:none;font-weight:600}nav .r{background:var(--gold);color:#101a38;padding:6px 16px;border-radius:99px;font-size:14px}
+.hero{padding:9vh 6vw 8vh;text-align:center;background:linear-gradient(135deg,#07122e,#13306b 60%,#4a1f7c);overflow:hidden}
+.hero small{color:var(--gold);letter-spacing:.2em;font-weight:700}
+.hero h1{font-size:clamp(38px,8vw,88px);letter-spacing:-.035em;line-height:1.04;margin:10px 0 14px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--gold),#fff1c2);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:620px;margin:0 auto;font-size:clamp(17px,2.4vw,23px);color:#d4daea}
+.btn{display:inline-block;margin-top:24px;background:var(--gold);color:#101a38;font-weight:700;padding:14px 30px;border-radius:99px;text-decoration:none;border:0;font-size:17px;cursor:pointer;font-family:inherit}
+.btn.o{background:transparent;color:var(--gold);border:1.5px solid var(--gold);margin-left:8px}
+.micro{font-size:13px;color:#cdd6f0;margin-top:12px}
+.stage3d{perspective:1100px;display:flex;justify-content:center;margin-top:44px}
+.phone{width:220px;height:420px;border-radius:36px;background:#0b1635;border:6px solid #1c2d5e;box-shadow:0 40px 70px rgba(0,0,0,.55),0 0 0 2px rgba(229,181,58,.35);transform-style:preserve-3d;animation:sp 9s ease-in-out infinite alternate;overflow:hidden;text-align:left;padding:16px 14px}
+@keyframes sp{from{transform:rotateY(-26deg) rotateX(7deg)}to{transform:rotateY(26deg) rotateX(-5deg)}}
+.phone .t{font-size:11px;color:var(--gold);font-weight:700;letter-spacing:.1em}.phone h4{margin:2px 0 10px;font-size:16px}
+.phone .v{height:120px;border-radius:14px;background:linear-gradient(135deg,#4a1f7c,#13306b);display:flex;align-items:center;justify-content:center;font-size:30px;margin-bottom:12px}
+.phone .l{display:flex;justify-content:space-between;padding:9px 10px;border-radius:10px;background:#101d44;margin-bottom:6px;font-size:12px}.phone .l.lk{opacity:.45}
+.sec{padding:10vh 6vw;max-width:1100px;margin:0 auto}
+h2{font-size:clamp(30px,5vw,56px);letter-spacing:-.03em;line-height:1.05;margin:0 0 10px}
+h2::after{content:"";display:block;width:48px;height:4px;background:var(--gold);margin-top:10px;border-radius:2px}
+.lead{color:var(--mut);font-size:clamp(16px,2vw,21px);max-width:660px;margin:14px 0 30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:linear-gradient(160deg,#101d44,#0b1635);border:1px solid var(--line);border-radius:26px;padding:26px;display:flex;flex-direction:column}
+.card h3{margin:4px 0 6px;font-size:24px}.card p{margin:0 0 10px;color:var(--mut)}.card ul{margin:0 0 14px;padding-left:18px;color:#d4daea}.card li{margin-bottom:4px}
+.n{color:var(--gold);font-weight:700;font-size:14px;letter-spacing:.08em}
+.price{font-size:20px;font-weight:700;color:var(--gold);margin:auto 0 10px}.price small{display:block;color:var(--mut);font-size:13px;font-weight:400}
+.tbc{color:#c9a8ee}
+.card .btn{margin-top:0;text-align:center}
+.chips{display:flex;flex-wrap:wrap;gap:10px}.chips span{border:1px solid var(--line);border-radius:99px;padding:8px 16px;color:#d4daea;background:#0b1635;font-size:15px}
+.unlock{background:linear-gradient(160deg,#101d44,#0b1635);border:1px solid var(--line);border-radius:26px;padding:24px;max-width:560px}
+.pb{height:8px;border-radius:99px;background:#16254f;overflow:hidden;margin:10px 0 16px}.pb i{display:block;height:100%;width:0;background:linear-gradient(90deg,#e5b53a,#fff1c2);transition:width .5s}
+.ls{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;background:#0c1938;border:1px solid var(--line);margin-bottom:8px}
+.ls.lock{opacity:.45}.ls.done{border-color:#2f7d4f}.ls span{flex:1}.ls button{background:var(--gold);color:#101a38;border:0;border-radius:99px;padding:6px 14px;font-weight:700;cursor:pointer;font-family:inherit}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;max-width:820px}.full{grid-column:1/-1}
+label{font-size:14px;color:var(--mut);display:block;margin-bottom:5px}
+input,select{width:100%;padding:13px;border-radius:12px;border:1px solid var(--line);background:#0c1938;color:var(--text);font:inherit}
+.chk{display:flex;flex-wrap:wrap;gap:8px}.chk label{display:flex;gap:6px;align-items:center;margin:0;color:#d4daea;border:1px solid var(--line);border-radius:99px;padding:7px 13px;background:#0b1635;font-size:14px}.chk input{width:auto}
+.pathsel{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pathsel button{background:#0b1635;color:#d4daea;border:1.5px solid var(--line);border-radius:16px;padding:14px;font:inherit;font-weight:600;cursor:pointer;text-align:left}.pathsel button.on{border-color:var(--gold);background:#16254f;color:#fff}
+.err{color:#ff8a7a;font-size:13px;min-height:15px}.ok{display:none;padding:14px;border-radius:12px;background:#12351f;color:#a8f0c0}
+.note{font-size:13px;color:var(--mut)}
+details{border:1px solid var(--line);border-radius:18px;padding:6px 20px;margin-bottom:12px;background:#0b1635}summary{cursor:pointer;font-size:18px;font-weight:600;padding:12px 0}details p{color:var(--mut);margin:0 0 14px}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+footer{padding:36px 6vw 70px;color:var(--mut);font-size:14px;text-align:center;border-top:1px solid var(--line)}
+@media(max-width:640px){.pathsel{grid-template-columns:1fr}.btn.o{margin-left:0}}
+@media(prefers-reduced-motion:reduce){.phone{animation:none;transform:rotateY(-12deg)}.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.step{background:linear-gradient(160deg,#101d44,#0b1635);border:1px solid #26335a;border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:14px}
+.step .n{color:#e5b53a;font-weight:700;font-size:14px;letter-spacing:.08em}
+.step h3{margin:0;font-size:22px}.step p{margin:0;color:#a1a9be}
+.vis{height:190px;border-radius:18px;background:#0c1938;border:1px solid #26335a;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center}
+.vis img{width:100%;height:100%;object-fit:cover;display:block}
+.mf{width:78%;display:grid;gap:8px}.mf i{display:block;height:22px;border-radius:7px;background:#16254f;border:1px solid #26335a}.mf i:nth-child(2){width:70%}.mf b{display:block;height:26px;border-radius:99px;background:#e5b53a;text-align:center;font:700 11px/26px system-ui;color:#101a38}
+.wa{width:86%;display:grid;gap:8px;font-size:12px}.wa span{padding:8px 11px;border-radius:12px;max-width:85%}.wa .a{background:#16254f;color:#d4daea;border-top-left-radius:3px}.wa .b{background:#0c5a3a;color:#d7ffe9;margin-left:auto;border-top-right-radius:3px}
+</style></head><body>
+
+<nav><a href="/">Watersrand</a><a class="r" href="#join">Reserve my place</a></nav>
+<header class="hero"><small>COMING SOON · GRADES 5 TO 12</small>
+<h1>Watersrand<br><em>Online Lessons.</em></h1>
+<p>Catch up, revise, or study from home. Recorded lessons from Watersrand teachers that open day by day.</p>
+<a class="btn" href="#join">Reserve my child’s place</a><a class="btn o" target="_blank" rel="noopener" href="https://wa.me/27826220202?text=Hi%20Watersrand%2C%20I%27d%20like%20to%20know%20more%20about%20the%20online%20lessons">Chat on WhatsApp</a>
+<div class="micro">Free to join · No payment now · First on the list, first contacted</div>
+<div class="stage3d"><div class="phone"><div class="t">MATHEMATICS</div><h4>Week 1</h4><div class="v">▶</div><div class="l"><span>Lesson 1</span><span>✓</span></div><div class="l"><span>Lesson 2</span><span>▶</span></div><div class="l lk"><span>Lesson 3</span><span>🔒</span></div><div class="l lk"><span>Lesson 4</span><span>🔒</span></div></div></div>
+</header>
+
+<section class="sec" id="paths"><h2 class="rv">Choose your path.</h2><p class="lead rv">Two options, so every family can find the right fit.</p>
+<div class="cards">
+<div class="card rv"><div class="n">OPTION 1</div><h3>Current learners</h3><p>For learners at Watersrand who want extra help to catch up and revise.</p>
+<ul><li>Recorded lessons for the subjects you choose</li><li>Lessons open one by one</li><li class="tbc">Notes and practice questions (to be confirmed)</li><li class="tbc">Help by WhatsApp (to be confirmed)</li></ul>
+<div class="price">Price announced when places open<small>First on the list, first contacted</small></div><button class="btn" data-path="current">Choose this option</button></div>
+<div class="card rv"><div class="n">OPTION 2</div><h3>Distance learners</h3><p>For families who live far away. Study from home and write your tests and exams at a campus.</p>
+<ul><li>Everything in Option 1</li><li class="tbc">Marked work and progress feedback (to be confirmed)</li><li class="tbc">Tests and exams at the nearest campus exam centre (to be confirmed)</li><li class="tbc">Registration details agreed with the school (to be confirmed)</li></ul>
+<div class="price">Price announced when places open<small>Agreed with the school</small></div><button class="btn" data-path="distance">Choose this option</button></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><h2 class="rv">How it works.</h2><p class="lead rv">Simple for parents, clear for learners.</p>
+<div class="rv"><div class="steps">
+<div class="step"><div class="n">STEP 1</div><div class="vis"><div class="mf"><i></i><i></i><i></i><b>Reserve my place</b></div></div><h3>Join the waiting list</h3><p>Choose your path and fill in the short form. It’s free.</p></div>
+<div class="step"><div class="n">STEP 2</div><div class="vis"><div class="wa"><span class="a">Hi! Your place is reserved. Here is how it works…</span><span class="b">Thank you, I’m ready to start</span><span class="a">Chat to us on WhatsApp: 082 622 0202</span></div></div><h3>We message you on WhatsApp</h3><p>We confirm your subjects and tell you when places open.</p></div>
+<div class="step"><div class="n">STEP 3</div><div class="vis"><img src="../images/classroom.jpg" alt="Learners studying" loading="lazy"></div><h3>Learn day by day</h3><p>Lessons open one by one, so learners always know what to do next.</p></div>
+</div></div></section>
+
+<section class="sec" style="padding-top:0"><h2 class="rv">Learn day by day.</h2><p class="lead rv">The next lesson opens when you finish the last one. Try it:</p>
+<div class="unlock rv"><div class="n">PREVIEW · HOW LESSONS OPEN</div><div class="pb"><i id="pbar"></i></div><div id="lst"></div></div></section>
+
+<section class="sec" style="padding-top:0"><h2 class="rv">Subjects.</h2><p class="lead rv">Based on the subjects Watersrand teaches. Choose yours on the form.</p>
+<div class="chips rv"><span>Mathematics</span><span>Maths Literacy</span><span>English</span><span>Afrikaans</span><span>Natural Sciences</span><span>Social Sciences</span><span>Economic Management Sciences</span><span>Technology</span><span>Physical Sciences</span><span>Life Sciences</span><span>Accounting</span><span>Business Studies</span><span>Economics</span><span>Geography</span><span>History</span><span>CAT / IT</span><span>Tourism</span><span>Life Orientation</span></div><p class="note rv" style="margin-top:14px">Subjects open as soon as there is enough interest. Tell us what you need.</p></section>
+
+<section class="sec" id="join" style="padding-top:0"><h2 class="rv">Reserve my place.</h2><p class="lead rv">Free to join. No payment now. We’ll message you on WhatsApp.</p>
+<form id="wl" novalidate>
+<div class="full"><label>I am…</label><div class="pathsel"><button type="button" data-path="current">A current Watersrand learner</button><button type="button" data-path="distance">A distance learner (study from home)</button></div><div class="err" data-for="path"></div></div>
+<div><label for="ln">Learner’s name</label><input id="ln"><div class="err" data-for="ln"></div></div>
+<div><label for="gr">Grade</label><select id="gr"><option value="">Select</option><option>Grade 5</option><option>Grade 6</option><option>Grade 7</option><option>Grade 8</option><option>Grade 9</option><option>Grade 10</option><option>Grade 11</option><option>Grade 12</option></select><div class="err" data-for="gr"></div></div>
+<div><label for="pn">Parent/guardian name</label><input id="pn"><div class="err" data-for="pn"></div></div>
+<div><label for="wa">WhatsApp number</label><input id="wa" type="tel"><div class="err" data-for="wa"></div></div>
+<div class="full"><label for="em">Email (optional)</label><input id="em" type="email"></div>
+<div id="fcur" class="full" style="display:none"><label for="cmp">Which campus does the learner attend?</label><select id="cmp"><option value="">Select</option><option>Johannesburg</option><option>Pretoria</option><option>Newcastle (KZN)</option></select></div>
+<div id="fdis" class="full" style="display:none;grid-template-columns:1fr 1fr;gap:14px"><div><label for="area">Town or area</label><input id="area"></div><div><label for="cp">Nearest campus for tests and exams</label><select id="cp"><option value="">Select</option><option>Johannesburg</option><option>Pretoria</option><option>Newcastle (KZN)</option><option>None of these</option></select></div></div>
+<div class="full"><label>Which subjects would help most?</label><div class="chk"><label><input type="checkbox" name="sub" value="Mathematics"> Mathematics</label><label><input type="checkbox" name="sub" value="Maths Literacy"> Maths Literacy</label><label><input type="checkbox" name="sub" value="English"> English</label><label><input type="checkbox" name="sub" value="Afrikaans"> Afrikaans</label><label><input type="checkbox" name="sub" value="Natural Sciences"> Natural Sciences</label><label><input type="checkbox" name="sub" value="Social Sciences"> Social Sciences</label><label><input type="checkbox" name="sub" value="Economic Management Sciences"> Economic Management Sciences</label><label><input type="checkbox" name="sub" value="Technology"> Technology</label><label><input type="checkbox" name="sub" value="Physical Sciences"> Physical Sciences</label><label><input type="checkbox" name="sub" value="Life Sciences"> Life Sciences</label><label><input type="checkbox" name="sub" value="Accounting"> Accounting</label><label><input type="checkbox" name="sub" value="Business Studies"> Business Studies</label><label><input type="checkbox" name="sub" value="Economics"> Economics</label><label><input type="checkbox" name="sub" value="Geography"> Geography</label><label><input type="checkbox" name="sub" value="History"> History</label><label><input type="checkbox" name="sub" value="CAT / IT"> CAT / IT</label><label><input type="checkbox" name="sub" value="Tourism"> Tourism</label><label><input type="checkbox" name="sub" value="Life Orientation"> Life Orientation</label></div></div>
+<div class="full"><label>What monthly price per subject would feel fair?</label><div class="chk"><label><input type="radio" name="pr" value="Under R150"> Under R150</label><label><input type="radio" name="pr" value="R150 to R250"> R150 to R250</label><label><input type="radio" name="pr" value="R250 to R350"> R250 to R350</label><label><input type="radio" name="pr" value="Not sure"> Not sure</label></div></div>
+<div class="full"><label style="display:flex;gap:8px;align-items:flex-start"><input type="checkbox" id="po" style="width:auto;margin-top:4px"> I consent to Watersrand contacting me about online lessons and processing this information (POPIA).</label><div class="err" data-for="po"></div></div>
+<div class="full"><button class="btn" type="submit" style="margin-top:0;width:100%">Reserve my place (free)</button><div class="micro" style="text-align:center">No payment now · First on the list, first contacted · Or <a href="https://wa.me/27826220202?text=Hi%20Watersrand%2C%20I%27d%20like%20to%20know%20more%20about%20the%20online%20lessons" target="_blank" rel="noopener" style="color:var(--gold)">chat on WhatsApp</a></div></div>
+<div class="full ok" id="ok">You’re on the list! We’ll message you on WhatsApp when places open.</div>
+<div class="full err" id="se" style="display:none;font-size:15px"></div>
+</form></section>
+
+<section class="sec" style="padding-top:0"><h2 class="rv">Questions.</h2>
+<details><summary>Is it free to join?</summary><p>Yes. Joining the waiting list is free and you don’t pay anything now.</p></details>
+<details><summary>Can my child study at home and only come in for tests and exams?</summary><p>That is what Option 2 is for. We’re finalising the details with the school, and everyone on the waiting list will hear first.</p></details>
+<details><summary>Who is it for?</summary><p>Learners in Grades 5 to 12, at Watersrand or anywhere in the country.</p></details>
+<details><summary>When does it start?</summary><p>We’ll announce the start date here and message the waiting list first.</p></details>
+<details><summary>What do I need?</summary><p>A phone, tablet or computer with an internet connection.</p></details>
+</section>
+<footer>Watersrand High &amp; Primary School · Educate • Empower • Excel<br><a href="https://www.facebook.com/profile.php?id=100076378900155" target="_blank" rel="noopener" style="color:var(--gold)">Facebook</a> · <a href="https://www.tiktok.com/@watersrandcombine" target="_blank" rel="noopener" style="color:var(--gold)">TikTok</a></footer>
+<script>
+var DEMO=false,ACCESS_KEY='c21333ca-7a11-47d4-88d6-1963058a9f1d',path='';
+var $=function(i){return document.getElementById(i)},f=$('wl');
+function setPath(p,go){path=p;[].forEach.call(document.querySelectorAll('.pathsel button'),function(b){b.classList.toggle('on',b.dataset.path===p)});$('fcur').style.display=p==='current'?'block':'none';$('fdis').style.display=p==='distance'?'grid':'none';f.querySelector('[data-for="path"]').textContent='';if(go)$('join').scrollIntoView({behavior:'smooth'})}
+[].forEach.call(document.querySelectorAll('[data-path]'),function(b){b.addEventListener('click',function(){setPath(b.dataset.path,!b.closest('.pathsel'))})});
+f.addEventListener('submit',function(e){e.preventDefault();var bad=false;
+function se(id,m){f.querySelector('[data-for="'+id+'"]').textContent=m||'';if(m)bad=true}
+se('path',path?'':'Please choose an option');
+['ln','gr','pn','wa'].forEach(function(id){se(id,$(id).value.trim()?'':'Required')});
+se('po',$('po').checked?'':'Consent is required');
+var ok=$('ok'),er=$('se');ok.style.display='none';er.style.display='none';if(bad)return;
+if(DEMO){ok.style.display='block';return}
+var subs=[].map.call(f.querySelectorAll('input[name=sub]:checked'),function(x){return x.value}).join(', ')||'Not chosen',pr=f.querySelector('input[name=pr]:checked');
+var d={access_key:ACCESS_KEY,from_name:'Watersrand Website',subject:'Online lessons waiting list ('+(path==='current'?'current learner':'distance learner')+'): '+$('ln').value+' ('+$('gr').value+')','Option':path==='current'?'Current learner':'Distance learner','Learner':$('ln').value,'Grade':$('gr').value,'Parent/guardian':$('pn').value,'WhatsApp':$('wa').value,'email':$('em').value,'Campus attended':$('cmp').value,'Town or area':$('area').value,'Nearest campus for exams':$('cp').value,'Subjects wanted':subs,'Fair monthly price per subject':pr?pr.value:'Not answered','POPIA consent':'Yes'};
+var bt=f.querySelector('button[type=submit]');bt.disabled=true;bt.textContent='Sending...';
+fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json()}).then(function(j){if(!j.success)throw 0;ok.style.display='block';f.reset();setPath('')}).catch(function(){er.textContent='Sorry, we could not send this. Please WhatsApp 082 622 0202.';er.style.display='block'}).then(function(){bt.disabled=false;bt.textContent='Reserve my place (free)'})});
+var L=['Lesson 1: Welcome','Lesson 2: The basics','Lesson 3: Practice','Lesson 4: Try it yourself','Lesson 5: Week check'],done=0;
+function draw(){$('pbar').style.width=(done/L.length*100)+'%';$('lst').innerHTML=L.map(function(t,i){var s=i<done?'done':(i===done?'':'lock');return '<div class="ls '+s+'"><span>'+(i<done?'✓ ':(i>done?'🔒 ':'▶ '))+t+'</span>'+(i===done?'<button data-i="'+i+'">Mark as done</button>':'')+'</div>'}).join('')+(done===L.length?'<p class="note">Week complete! The next week opens.</p>':'')}
+$('lst').addEventListener('click',function(e){if(e.target.tagName==='BUTTON'){done++;draw()}});draw();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+[].forEach.call(document.querySelectorAll('.rv'),function(e,i){e.style.transitionDelay=(i%4)*70+'ms';io.observe(e)});
+</script>
+</body></html>
